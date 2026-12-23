@@ -1,0 +1,6 @@
+{
+  "name": "MIR AI Trading Signal",
+  "description": "Institutional multi-market AI trading signal platform powered by Mahfujul Islam with verified live market data, technical indicator engine, and Gemini analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

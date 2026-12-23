@@ -1,0 +1,136 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isVerified() && (
+        request.auth.token.email == 'mahfujul848@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidUser(data) {
+      return data.keys().hasAll(['uid', 'displayName', 'role', 'defaultMarket', 'defaultTimeframe', 'disclaimerAccepted', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'role', 'defaultMarket', 'defaultTimeframe', 'disclaimerAccepted', 'createdAt', 'updatedAt'])
+        && data.uid is string && data.uid.size() <= 128 && data.uid == request.auth.uid
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80
+        && data.role in ['user', 'admin']
+        && data.defaultMarket in ['crypto', 'forex', 'stocks']
+        && data.defaultTimeframe in ['1m', '5m', '15m', '30m', '1h', '4h', '1d', '1w']
+        && data.disclaimerAccepted is bool;
+    }
+
+    function isValidUserPrivate(data) {
+      return data.keys().hasAll(['uid', 'email', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'email', 'updatedAt'])
+        && data.uid is string && data.uid == request.auth.uid
+        && data.email is string && data.email.size() <= 180;
+    }
+
+    function isValidWatchlistItem(data) {
+      return data.keys().hasAll(['ownerId', 'symbol', 'market', 'createdAt'])
+        && data.keys().hasOnly(['ownerId', 'symbol', 'market', 'createdAt'])
+        && data.ownerId is string && data.ownerId == request.auth.uid
+        && data.symbol is string && data.symbol.size() >= 1 && data.symbol.size() <= 32
+        && data.market in ['crypto', 'forex', 'stocks'];
+    }
+
+    function isValidNotification(data) {
+      return data.keys().hasAll(['id', 'ownerId', 'category', 'title', 'message', 'read', 'createdAt'])
+        && data.keys().hasOnly(['id', 'ownerId', 'category', 'title', 'message', 'read', 'createdAt'])
+        && data.id is string && data.id.size() <= 128
+        && data.ownerId is string && data.ownerId.size() <= 128
+        && data.category in ['STRONG_BUY', 'BUY', 'SELL', 'STRONG_SELL', 'SL_REACHED', 'TP_REACHED', 'VOLATILITY', 'SYSTEM']
+        && data.title is string && data.title.size() <= 120
+        && data.message is string && data.message.size() <= 500
+        && data.read is bool;
+    }
+
+    match /admins/{adminId} {
+      allow get: if isSignedIn() && isValidId(adminId) && (isOwner(adminId) || isAdmin());
+      allow write: if isAdmin() && isValidId(adminId);
+    }
+
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isVerified() && isValidId(userId) && isOwner(userId) && isValidUser(incoming()) && incoming().role == 'user' && incoming().createdAt == request.time && incoming().updatedAt == request.time;
+      allow update: if isVerified() && isValidId(userId) && isValidUser(incoming()) && (
+        (isOwner(userId) && incoming().role == existing().role && incoming().createdAt == existing().createdAt && incoming().updatedAt == request.time && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'defaultMarket', 'defaultTimeframe', 'disclaimerAccepted', 'updatedAt'])) ||
+        isAdmin()
+      );
+      allow delete: if isAdmin() && isValidId(userId);
+
+      match /private/{docId} {
+        allow get: if isValidId(userId) && isValidId(docId) && (isOwner(userId) || isAdmin());
+        allow create, update: if isVerified() && isValidId(userId) && isValidId(docId) && isOwner(userId) && isValidUserPrivate(incoming()) && incoming().updatedAt == request.time;
+        allow delete: if isAdmin() && isValidId(userId) && isValidId(docId);
+      }
+    }
+
+    match /trading_pairs/{pairId} {
+      allow get: if isValidId(pairId) && isSignedIn();
+      allow list: if isSignedIn() && resource.data.enabled is bool;
+      allow create, update, delete: if isAdmin() && isValidId(pairId);
+    }
+
+    match /trading_signals/{signalId} {
+      allow get: if isValidId(signalId) && isSignedIn() && (existing().ownerId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isAdmin());
+      allow create: if isVerified() && isValidId(signalId) && incoming().ownerId == request.auth.uid && incoming().createdAt == request.time;
+      allow update: if isVerified() && isValidId(signalId) && (
+        isAdmin() ||
+        (existing().ownerId == request.auth.uid && existing().outcome == 'OPEN' && incoming().ownerId == existing().ownerId && incoming().diff(existing()).affectedKeys().hasOnly(['outcome']))
+      );
+      allow delete: if isAdmin() && isValidId(signalId);
+    }
+
+    match /watchlists/{itemId} {
+      allow get: if isValidId(itemId) && isSignedIn() && (existing().ownerId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && resource.data.ownerId == request.auth.uid;
+      allow create: if isVerified() && isValidId(itemId) && isValidWatchlistItem(incoming()) && incoming().createdAt == request.time;
+      allow delete: if isVerified() && isValidId(itemId) && (existing().ownerId == request.auth.uid || isAdmin());
+    }
+
+    match /notifications/{notifId} {
+      allow get: if isValidId(notifId) && isSignedIn() && (existing().ownerId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && resource.data.ownerId == request.auth.uid;
+      allow create: if isVerified() && isValidId(notifId) && isValidNotification(incoming()) && (incoming().ownerId == request.auth.uid || isAdmin()) && incoming().createdAt == request.time;
+      allow update: if isVerified() && isValidId(notifId) && isValidNotification(incoming()) && existing().ownerId == request.auth.uid && incoming().ownerId == existing().ownerId && incoming().diff(existing()).affectedKeys().hasOnly(['read']);
+      allow delete: if isVerified() && isValidId(notifId) && (existing().ownerId == request.auth.uid || isAdmin());
+    }
+
+    match /admin_settings/{settingId} {
+      allow get: if isValidId(settingId) && isSignedIn();
+      allow write: if isAdmin() && isValidId(settingId);
+    }
+  }
+}

@@ -1,0 +1,1015 @@
+{
+  "users": [],
+  "pairs": [
+    {
+      "symbol": "EURUSD",
+      "displayName": "EUR/USD",
+      "baseCode": "EUR",
+      "quoteCode": "USD",
+      "baseFlag": "🇪🇺",
+      "quoteFlag": "🇺🇸",
+      "category": "forex",
+      "provider": "Yahoo Finance FX",
+      "providerSymbol": "EURUSD=X",
+      "decimals": 5,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "GBPUSD",
+      "displayName": "GBP/USD",
+      "baseCode": "GBP",
+      "quoteCode": "USD",
+      "baseFlag": "🇬🇧",
+      "quoteFlag": "🇺🇸",
+      "category": "forex",
+      "provider": "Yahoo Finance FX",
+      "providerSymbol": "GBPUSD=X",
+      "decimals": 5,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "USDJPY",
+      "displayName": "USD/JPY",
+      "baseCode": "USD",
+      "quoteCode": "JPY",
+      "baseFlag": "🇺🇸",
+      "quoteFlag": "🇯🇵",
+      "category": "forex",
+      "provider": "Yahoo Finance FX",
+      "providerSymbol": "USDJPY=X",
+      "decimals": 3,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "AUDUSD",
+      "displayName": "AUD/USD",
+      "baseCode": "AUD",
+      "quoteCode": "USD",
+      "baseFlag": "🇦🇺",
+      "quoteFlag": "🇺🇸",
+      "category": "forex",
+      "provider": "Yahoo Finance FX",
+      "providerSymbol": "AUDUSD=X",
+      "decimals": 5,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "EURJPY",
+      "displayName": "EUR/JPY",
+      "baseCode": "EUR",
+      "quoteCode": "JPY",
+      "baseFlag": "🇪🇺",
+      "quoteFlag": "🇯🇵",
+      "category": "forex",
+      "provider": "Yahoo Finance FX",
+      "providerSymbol": "EURJPY=X",
+      "decimals": 3,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "displayName": "BTC/USDT",
+      "baseCode": "BTC",
+      "quoteCode": "USDT",
+      "baseFlag": "₿",
+      "quoteFlag": "💵",
+      "category": "crypto",
+      "provider": "Binance Live",
+      "providerSymbol": "BTCUSDT",
+      "decimals": 2,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "ETHUSDT",
+      "displayName": "ETH/USDT",
+      "baseCode": "ETH",
+      "quoteCode": "USDT",
+      "baseFlag": "Ξ",
+      "quoteFlag": "💵",
+      "category": "crypto",
+      "provider": "Binance Live",
+      "providerSymbol": "ETHUSDT",
+      "decimals": 2,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "SOLUSDT",
+      "displayName": "SOL/USDT",
+      "baseCode": "SOL",
+      "quoteCode": "USDT",
+      "baseFlag": "◎",
+      "quoteFlag": "💵",
+      "category": "crypto",
+      "provider": "Binance Live",
+      "providerSymbol": "SOLUSDT",
+      "decimals": 2,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "USDCHF",
+      "displayName": "USD/CHF",
+      "baseCode": "USD",
+      "quoteCode": "CHF",
+      "baseFlag": "🇺🇸",
+      "quoteFlag": "🇨🇭",
+      "category": "forex",
+      "provider": "Yahoo Finance FX",
+      "providerSymbol": "USDCHF=X",
+      "decimals": 5,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "USDCAD",
+      "displayName": "USD/CAD",
+      "baseCode": "USD",
+      "quoteCode": "CAD",
+      "baseFlag": "🇺🇸",
+      "quoteFlag": "🇨🇦",
+      "category": "forex",
+      "provider": "Yahoo Finance FX",
+      "providerSymbol": "USDCAD=X",
+      "decimals": 5,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "NZDUSD",
+      "displayName": "NZD/USD",
+      "baseCode": "NZD",
+      "quoteCode": "USD",
+      "baseFlag": "🇳🇿",
+      "quoteFlag": "🇺🇸",
+      "category": "forex",
+      "provider": "Yahoo Finance FX",
+      "providerSymbol": "NZDUSD=X",
+      "decimals": 5,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "EURGBP",
+      "displayName": "EUR/GBP",
+      "baseCode": "EUR",
+      "quoteCode": "GBP",
+      "baseFlag": "🇪🇺",
+      "quoteFlag": "🇬🇧",
+      "category": "forex",
+      "provider": "Yahoo Finance FX",
+      "providerSymbol": "EURGBP=X",
+      "decimals": 5,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "GBPJPY",
+      "displayName": "GBP/JPY",
+      "baseCode": "GBP",
+      "quoteCode": "JPY",
+      "baseFlag": "🇬🇧",
+      "quoteFlag": "🇯🇵",
+      "category": "forex",
+      "provider": "Yahoo Finance FX",
+      "providerSymbol": "GBPJPY=X",
+      "decimals": 3,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "EURCHF",
+      "displayName": "EUR/CHF",
+      "baseCode": "EUR",
+      "quoteCode": "CHF",
+      "baseFlag": "🇪🇺",
+      "quoteFlag": "🇨🇭",
+      "category": "forex",
+      "provider": "Yahoo Finance FX",
+      "providerSymbol": "EURCHF=X",
+      "decimals": 5,
+      "enabled": true,
+      "isOtc": false
+    },
+    {
+      "symbol": "USDPHP-OTC",
+      "displayName": "USD/PHP OTC",
+      "baseCode": "USD",
+      "quoteCode": "PHP",
+      "baseFlag": "🇺🇸",
+      "quoteFlag": "🇵🇭",
+      "category": "otc",
+      "provider": "Authorized OTC Feed",
+      "providerSymbol": "USDPHP-OTC",
+      "decimals": 4,
+      "enabled": true,
+      "isOtc": true
+    },
+    {
+      "symbol": "GBPNZD-OTC",
+      "displayName": "GBP/NZD OTC",
+      "baseCode": "GBP",
+      "quoteCode": "NZD",
+      "baseFlag": "🇬🇧",
+      "quoteFlag": "🇳🇿",
+      "category": "otc",
+      "provider": "Authorized OTC Feed",
+      "providerSymbol": "GBPNZD-OTC",
+      "decimals": 5,
+      "enabled": true,
+      "isOtc": true
+    },
+    {
+      "symbol": "AUDNZD-OTC",
+      "displayName": "AUD/NZD OTC",
+      "baseCode": "AUD",
+      "quoteCode": "NZD",
+      "baseFlag": "🇦🇺",
+      "quoteFlag": "🇳🇿",
+      "category": "otc",
+      "provider": "Authorized OTC Feed",
+      "providerSymbol": "AUDNZD-OTC",
+      "decimals": 5,
+      "enabled": true,
+      "isOtc": true
+    },
+    {
+      "symbol": "NZDJPY-OTC",
+      "displayName": "NZD/JPY OTC",
+      "baseCode": "NZD",
+      "quoteCode": "JPY",
+      "baseFlag": "🇳🇿",
+      "quoteFlag": "🇯🇵",
+      "category": "otc",
+      "provider": "Authorized OTC Feed",
+      "providerSymbol": "NZDJPY-OTC",
+      "decimals": 3,
+      "enabled": true,
+      "isOtc": true
+    }
+  ],
+  "signals": [
+    {
+      "id": "MIR-0D2452",
+      "symbol": "BTCUSDT",
+      "displayName": "BTC/USDT",
+      "baseFlag": "₿",
+      "quoteFlag": "💵",
+      "category": "crypto",
+      "isOtc": false,
+      "direction": "NO TRADE",
+      "duration": 1,
+      "entryTimeUtc": "2026-12-23T07:32:00.000Z",
+      "entryTimeDisplay": "01:32 PM",
+      "timezone": "Asia/Dhaka",
+      "completedAtUtc": "2026-12-23T07:30:45.004Z",
+      "aiModel": "claude",
+      "aiModelName": "Claude",
+      "dataSource": "Binance Live",
+      "freshnessSeconds": 45,
+      "isFresh": true,
+      "currentPrice": 47391.78,
+      "decimals": 2,
+      "confidenceNote": "WEAK confluence + bearish momentum divergence + stochastic oversold create uncertainty. No trade recommended until clear momentum alignment or strong break of key levels. Past performance is not indicative of future results; risk management essential.",
+      "rationale": "Confluence strength is WEAK with mixed signals: 4 bullish vs 3 bearish factors, but MACD histogram is falling (-7.88) with negative slope, and Stochastic is deeply bearish (21.2%K). Bullish EMA structure conflicts sharply with bearish momentum divergence and closed candle weakness.",
+      "conflictingFactors": [
+        "MACD histogram negative and falling slope contradicts EMA bullish bias",
+        "Stochastic %K deeply oversold at 21.2 signals momentum exhaustion",
+        "Bearish closed candle closes above bullish technical backdrop",
+        "RSI neutral at 52.5 lacks decisive directional conviction"
+      ],
+      "checks": {
+        "marketStructure": {
+          "label": "Market Structure",
+          "status": "Bullish",
+          "detail": "Bullish market structure (higher highs/lows) confirmed, but price is mid-range between support 47259.49 and resistance 47496.52—no aggressive breakout momentum visible.",
+          "aligned": true
+        },
+        "momentum": {
+          "label": "Momentum",
+          "status": "Neutral",
+          "detail": "Neutral momentum state: MACD falling despite bullish EMA 10/14; Stochastic bearish divergence warns of short-term pullback risk. Low volatility (0.315 bandwidth) constrains directional move potential.",
+          "aligned": false
+        },
+        "keyLevels": {
+          "label": "Key Levels",
+          "status": "Mid Range",
+          "detail": "Price 47391.78 sits centrally between support and resistance. Bollinger Bands at 0.46%B indicate mid-band positioning with no exhaustion. Break of 47496.52 resistance needed to validate CALL; drop below 47259.49 would confirm PUT.",
+          "aligned": true
+        }
+      },
+      "indicators": {
+        "ema10": 47405.31543908085,
+        "ema14": 47401.25901132736,
+        "ema50": 47329.45195664954,
+        "emaCrossover": "Bullish",
+        "rsi14": 52.52,
+        "macdHistogram": -7.884173187061897,
+        "stochK": 21.2,
+        "stochD": 30.7,
+        "bollingerPercentB": 0.46,
+        "supportLevel": 47259.49,
+        "resistanceLevel": 47496.52,
+        "volatilityState": "Low",
+        "candlePattern": "Bearish Close"
+      },
+      "confluence": {
+        "strength": "WEAK",
+        "bias": "Bullish",
+        "alignedCount": 4,
+        "totalFactors": 7,
+        "bullishCount": 4,
+        "bearishCount": 3,
+        "exhausted": false,
+        "exhaustionNote": null,
+        "factors": [
+          {
+            "key": "ema10_14",
+            "label": "EMA 10/14",
+            "bias": "Bullish",
+            "value": "Bullish"
+          },
+          {
+            "key": "ema50",
+            "label": "EMA 50 Trend",
+            "bias": "Bullish",
+            "value": "Above"
+          },
+          {
+            "key": "rsi",
+            "label": "RSI (14)",
+            "bias": "Bullish",
+            "value": "52.5"
+          },
+          {
+            "key": "macd",
+            "label": "MACD",
+            "bias": "Bearish",
+            "value": "-7.88 (Falling)"
+          },
+          {
+            "key": "stochastic",
+            "label": "Stochastic",
+            "bias": "Bearish",
+            "value": "21/31"
+          },
+          {
+            "key": "structure",
+            "label": "Structure",
+            "bias": "Bullish",
+            "value": "Bullish"
+          },
+          {
+            "key": "candle",
+            "label": "Closed Candle",
+            "bias": "Bearish",
+            "value": "Bearish Close"
+          }
+        ]
+      },
+      "outcome": "PENDING",
+      "verifiedClosePrice": null,
+      "verifiedAt": null,
+      "createdAt": "2026-12-23T07:30:45.004Z",
+      "ownerId": "guest"
+    },
+    {
+      "id": "MIR-A4DDD7",
+      "symbol": "EURUSD",
+      "displayName": "EUR/USD",
+      "baseFlag": "🇪🇺",
+      "quoteFlag": "🇺🇸",
+      "category": "forex",
+      "isOtc": false,
+      "direction": "NO TRADE",
+      "duration": 1,
+      "entryTimeUtc": "2026-12-23T07:31:00.000Z",
+      "entryTimeDisplay": "01:31 PM",
+      "timezone": "Asia/Dhaka",
+      "completedAtUtc": "2026-12-23T07:30:40.608Z",
+      "aiModel": "gemini",
+      "aiModelName": "Gemini",
+      "dataSource": "Yahoo Finance FX",
+      "freshnessSeconds": 33,
+      "isFresh": true,
+      "currentPrice": 1.0686043500900269,
+      "decimals": 5,
+      "confidenceNote": "Trading involves risk. Past performance is not indicative of future results.",
+      "rationale": "Confluence strength is weak with a neutral bias. Mixed signals from RSI, MACD, and candle pattern suggest indecision.",
+      "conflictingFactors": [
+        "RSI is bearish (46.7)",
+        "MACD is bearish (Falling)",
+        "Closed Candle is Doji Indecision",
+        "EMA 10/14 crossover is neutral"
+      ],
+      "checks": {
+        "marketStructure": {
+          "label": "Market Structure",
+          "status": "Bullish",
+          "detail": "Bullish structure confirmed",
+          "aligned": true
+        },
+        "momentum": {
+          "label": "Momentum",
+          "status": "Neutral",
+          "detail": "Neutral momentum signals",
+          "aligned": false
+        },
+        "keyLevels": {
+          "label": "Key Levels",
+          "status": "Mid Range",
+          "detail": "Price mid-range between support and resistance",
+          "aligned": true
+        }
+      },
+      "indicators": {
+        "ema10": 1.068731701595245,
+        "ema14": 1.0687423931770086,
+        "ema50": 1.0685463265611428,
+        "emaCrossover": "Neutral",
+        "rsi14": 46.7,
+        "macdHistogram": -0.000055928080041515256,
+        "stochK": 0,
+        "stochD": 8.3,
+        "bollingerPercentB": 0.15,
+        "supportLevel": 1.0679197311401367,
+        "resistanceLevel": 1.0690613985061646,
+        "volatilityState": "Low",
+        "candlePattern": "Doji Indecision"
+      },
+      "confluence": {
+        "strength": "WEAK",
+        "bias": "Neutral",
+        "alignedCount": 2,
+        "totalFactors": 7,
+        "bullishCount": 2,
+        "bearishCount": 2,
+        "exhausted": false,
+        "exhaustionNote": null,
+        "factors": [
+          {
+            "key": "ema10_14",
+            "label": "EMA 10/14",
+            "bias": "Neutral",
+            "value": "Neutral"
+          },
+          {
+            "key": "ema50",
+            "label": "EMA 50 Trend",
+            "bias": "Bullish",
+            "value": "Above"
+          },
+          {
+            "key": "rsi",
+            "label": "RSI (14)",
+            "bias": "Bearish",
+            "value": "46.7"
+          },
+          {
+            "key": "macd",
+            "label": "MACD",
+            "bias": "Bearish",
+            "value": "-0.00006 (Falling)"
+          },
+          {
+            "key": "stochastic",
+            "label": "Stochastic",
+            "bias": "Neutral",
+            "value": "0/8"
+          },
+          {
+            "key": "structure",
+            "label": "Structure",
+            "bias": "Bullish",
+            "value": "Bullish"
+          },
+          {
+            "key": "candle",
+            "label": "Closed Candle",
+            "bias": "Neutral",
+            "value": "Doji Indecision"
+          }
+        ]
+      },
+      "outcome": "PENDING",
+      "verifiedClosePrice": null,
+      "verifiedAt": null,
+      "createdAt": "2026-12-23T07:30:40.608Z",
+      "ownerId": "guest"
+    },
+    {
+      "id": "MIR-1AE910",
+      "symbol": "EURUSD",
+      "displayName": "EUR/USD",
+      "baseFlag": "🇪🇺",
+      "quoteFlag": "🇺🇸",
+      "category": "forex",
+      "isOtc": false,
+      "direction": "CALL",
+      "duration": 5,
+      "entryTimeUtc": "2026-12-23T07:20:00.000Z",
+      "entryTimeDisplay": "01:20 PM",
+      "timezone": "Asia/Dhaka",
+      "completedAtUtc": "2026-12-23T07:17:21.698Z",
+      "aiModel": "chatgpt",
+      "aiModelName": "ChatGPT",
+      "dataSource": "Yahoo Finance FX",
+      "freshnessSeconds": 14,
+      "isFresh": true,
+      "currentPrice": 1.0689470767974854,
+      "decimals": 5,
+      "confidenceNote": "No guarantees of profit; monitor closely.",
+      "rationale": "Three core bullish indicators align with a bullish market structure, suggesting upward momentum in the EUR/USD pair.",
+      "conflictingFactors": [
+        "Price is currently mid-range between support and resistance."
+      ],
+      "checks": {
+        "marketStructure": {
+          "label": "Market Structure",
+          "status": "Bullish",
+          "detail": "Higher highs and higher lows indicate a bullish trend.",
+          "aligned": true
+        },
+        "momentum": {
+          "label": "Momentum",
+          "status": "Bullish",
+          "detail": "Bullish EMA crossover, strong RSI, and positive MACD histogram.",
+          "aligned": true
+        },
+        "keyLevels": {
+          "label": "Key Levels",
+          "status": "Mid Range",
+          "detail": "Trading between support at 1.0678 and resistance at 1.0700.",
+          "aligned": true
+        }
+      },
+      "indicators": {
+        "ema10": 1.0685731087540271,
+        "ema14": 1.0684845727569274,
+        "emaCrossover": "Bullish",
+        "rsi14": 64.4,
+        "macdHistogram": 0.00014607823914193318,
+        "supportLevel": 1.0678056478500366,
+        "resistanceLevel": 1.0699764490127563,
+        "volatilityState": "Low",
+        "candlePattern": "Bullish Close"
+      },
+      "outcome": "PENDING",
+      "verifiedClosePrice": null,
+      "verifiedAt": null,
+      "createdAt": "2026-12-23T07:17:21.698Z",
+      "ownerId": "guest"
+    },
+    {
+      "id": "MIR-B8CBEE",
+      "symbol": "BTCUSDT",
+      "displayName": "BTC/USDT",
+      "baseFlag": "₿",
+      "quoteFlag": "💵",
+      "category": "crypto",
+      "isOtc": false,
+      "direction": "CALL",
+      "duration": 1,
+      "entryTimeUtc": "2026-12-23T07:18:00.000Z",
+      "entryTimeDisplay": "01:18 PM",
+      "timezone": "Asia/Dhaka",
+      "completedAtUtc": "2026-12-23T07:17:17.748Z",
+      "aiModel": "gemini",
+      "aiModelName": "Gemini",
+      "dataSource": "Binance Live",
+      "freshnessSeconds": 18,
+      "isFresh": true,
+      "currentPrice": 47403,
+      "decimals": 2,
+      "confidenceNote": "This is not financial advice. Trade at your own risk.",
+      "rationale": "Bullish momentum across EMA, RSI, and MACD indicators, coupled with a confirmed bullish market structure, suggests upward price movement.",
+      "conflictingFactors": [
+        "Price is currently testing the immediate resistance level."
+      ],
+      "checks": {
+        "marketStructure": {
+          "label": "Market Structure",
+          "status": "Bullish",
+          "detail": "Bullish",
+          "aligned": true
+        },
+        "momentum": {
+          "label": "Momentum",
+          "status": "Bullish",
+          "detail": "Bullish",
+          "aligned": true
+        },
+        "keyLevels": {
+          "label": "Key Levels",
+          "status": "Near Resistance",
+          "detail": "Near Resistance",
+          "aligned": true
+        }
+      },
+      "indicators": {
+        "ema10": 47365.984420274246,
+        "ema14": 47353.27824227681,
+        "emaCrossover": "Bullish",
+        "rsi14": 64.82,
+        "macdHistogram": 2.116884639476318,
+        "supportLevel": 47200,
+        "resistanceLevel": 47411.65,
+        "volatilityState": "Normal",
+        "candlePattern": "Bullish Close"
+      },
+      "outcome": "PENDING",
+      "verifiedClosePrice": null,
+      "verifiedAt": null,
+      "createdAt": "2026-12-23T07:17:17.748Z",
+      "ownerId": "guest"
+    },
+    {
+      "id": "MIR-C12AA3",
+      "symbol": "BTCUSDT",
+      "displayName": "BTC/USDT",
+      "baseFlag": "₿",
+      "quoteFlag": "💵",
+      "category": "crypto",
+      "isOtc": false,
+      "direction": "CALL",
+      "duration": 1,
+      "entryTimeUtc": "2026-12-23T07:13:00.000Z",
+      "entryTimeDisplay": "01:13 PM",
+      "timezone": "Asia/Dhaka",
+      "completedAtUtc": "2026-12-23T07:12:17.576Z",
+      "aiModel": "claude",
+      "aiModelName": "Claude",
+      "dataSource": "Binance Live",
+      "freshnessSeconds": 18,
+      "isFresh": true,
+      "currentPrice": 47353.32,
+      "decimals": 2,
+      "confidenceNote": "1m timeframe signals are short-term only. No guarantee of profit. Confirm with higher timeframe bias and manage risk accordingly.",
+      "rationale": "Bullish EMA 10/14 crossover with positive MACD histogram (1.20) and RSI at 61.69 indicates sustained upward momentum. Market structure confirms higher highs/lows despite bearish candle close; price near resistance presents potential breakout opportunity.",
+      "conflictingFactors": [
+        "Bearish candle close contradicts bullish momentum",
+        "Price at resistance may face rejection",
+        "Low volatility could limit upside extension"
+      ],
+      "checks": {
+        "marketStructure": {
+          "label": "Market Structure",
+          "status": "Bullish",
+          "detail": "Confirmed bullish structure with higher highs and higher lows intact.",
+          "aligned": true
+        },
+        "momentum": {
+          "label": "Momentum",
+          "status": "Bullish",
+          "detail": "EMA bullish, RSI 61.69 (overbought zone), MACD histogram positive and rising.",
+          "aligned": true
+        },
+        "keyLevels": {
+          "label": "Key Levels",
+          "status": "Near Resistance",
+          "detail": "Price 47353.32 testing resistance 47399.86; support at 47175 provides 178 pips downside buffer.",
+          "aligned": true
+        }
+      },
+      "indicators": {
+        "ema10": 47339.29030183787,
+        "ema14": 47326.61796236969,
+        "emaCrossover": "Bullish",
+        "rsi14": 61.69,
+        "macdHistogram": 1.204546153147362,
+        "supportLevel": 47175,
+        "resistanceLevel": 47399.86,
+        "volatilityState": "Low",
+        "candlePattern": "Bearish Close"
+      },
+      "outcome": "PENDING",
+      "verifiedClosePrice": null,
+      "verifiedAt": null,
+      "createdAt": "2026-12-23T07:12:17.576Z",
+      "ownerId": "guest"
+    },
+    {
+      "id": "MIR-AC44ED",
+      "symbol": "EURGBP",
+      "displayName": "EUR/GBP",
+      "baseFlag": "🇪🇺",
+      "quoteFlag": "🇬🇧",
+      "category": "forex",
+      "isOtc": false,
+      "direction": "NO TRADE",
+      "duration": 5,
+      "entryTimeUtc": "2026-12-23T07:15:00.000Z",
+      "entryTimeDisplay": "01:15 PM",
+      "timezone": "Asia/Dhaka",
+      "completedAtUtc": "2026-12-23T07:11:48.409Z",
+      "aiModel": "chatgpt",
+      "aiModelName": "ChatGPT",
+      "dataSource": "Yahoo Finance FX",
+      "freshnessSeconds": 4,
+      "isFresh": true,
+      "currentPrice": 0.8366900086402893,
+      "decimals": 5,
+      "confidenceNote": "Trade direction is uncertain; proceed with caution.",
+      "rationale": "Current indicators show a neutral EMA crossover and low volatility with mixed momentum signals. The Doji candlestick pattern indicates indecision in the market.",
+      "conflictingFactors": [
+        "EMA Crossover Neutral",
+        "RSI Neutral",
+        "MACD Histogram Negative",
+        "Doji Indecision"
+      ],
+      "checks": {
+        "marketStructure": {
+          "label": "Market Structure",
+          "status": "Ranging",
+          "detail": "Market is ranging with consolidation.",
+          "aligned": false
+        },
+        "momentum": {
+          "label": "Momentum",
+          "status": "Neutral",
+          "detail": "Momentum is neutral with no clear direction.",
+          "aligned": false
+        },
+        "keyLevels": {
+          "label": "Key Levels",
+          "status": "Mid Range",
+          "detail": "Price is mid-range between support and resistance.",
+          "aligned": true
+        }
+      },
+      "indicators": {
+        "ema10": 0.8366946637154531,
+        "ema14": 0.8367103353161739,
+        "emaCrossover": "Neutral",
+        "rsi14": 46.48,
+        "macdHistogram": -0.000012410080121810453,
+        "supportLevel": 0.8364400267601013,
+        "resistanceLevel": 0.8370000123977661,
+        "volatilityState": "Low",
+        "candlePattern": "Doji Indecision"
+      },
+      "outcome": "PENDING",
+      "verifiedClosePrice": null,
+      "verifiedAt": null,
+      "createdAt": "2026-12-23T07:11:48.409Z",
+      "ownerId": "guest"
+    },
+    {
+      "id": "MIR-4AF60F",
+      "symbol": "BTCUSDT",
+      "displayName": "BTC/USDT",
+      "baseFlag": "₿",
+      "quoteFlag": "💵",
+      "category": "crypto",
+      "isOtc": false,
+      "direction": "NO TRADE",
+      "duration": 1,
+      "entryTimeUtc": "2026-12-23T07:12:00.000Z",
+      "entryTimeDisplay": "01:12 PM",
+      "timezone": "Asia/Dhaka",
+      "completedAtUtc": "2026-12-23T07:11:12.253Z",
+      "aiModel": "gemini",
+      "aiModelName": "Gemini",
+      "dataSource": "Binance Live",
+      "freshnessSeconds": 12,
+      "isFresh": true,
+      "currentPrice": 47334.42,
+      "decimals": 2,
+      "confidenceNote": "Trade with caution. Past performance is not indicative of future results.",
+      "rationale": "While bullish momentum exists with EMA crossover and positive MACD histogram, the price is near resistance and a bearish candlestick pattern emerged, creating conflicting signals.",
+      "conflictingFactors": [
+        "Near Resistance",
+        "Bearish Close Candlestick Pattern"
+      ],
+      "checks": {
+        "marketStructure": {
+          "label": "Market Structure",
+          "status": "Bullish",
+          "detail": "Bullish",
+          "aligned": true
+        },
+        "momentum": {
+          "label": "Momentum",
+          "status": "Bullish",
+          "detail": "Bullish",
+          "aligned": true
+        },
+        "keyLevels": {
+          "label": "Key Levels",
+          "status": "Near Resistance",
+          "detail": "Near Resistance",
+          "aligned": true
+        }
+      },
+      "indicators": {
+        "ema10": 47328.654409316994,
+        "ema14": 47316.996623247534,
+        "emaCrossover": "Bullish",
+        "rsi14": 61.17,
+        "macdHistogram": 0.05746793227623925,
+        "supportLevel": 47162.29,
+        "resistanceLevel": 47380,
+        "volatilityState": "Low",
+        "candlePattern": "Bearish Close"
+      },
+      "outcome": "PENDING",
+      "verifiedClosePrice": null,
+      "verifiedAt": null,
+      "createdAt": "2026-12-23T07:11:12.253Z",
+      "ownerId": "guest"
+    },
+    {
+      "id": "MIR-9697EA",
+      "symbol": "BTCUSDT",
+      "displayName": "BTC/USDT",
+      "baseFlag": "₿",
+      "quoteFlag": "💵",
+      "category": "crypto",
+      "isOtc": false,
+      "direction": "NO TRADE",
+      "duration": 1,
+      "entryTimeUtc": "2026-12-23T07:11:00.000Z",
+      "entryTimeDisplay": "01:11 PM",
+      "timezone": "Asia/Dhaka",
+      "completedAtUtc": "2026-12-23T07:10:33.544Z",
+      "aiModel": "chatgpt",
+      "aiModelName": "ChatGPT",
+      "dataSource": "Binance Live",
+      "freshnessSeconds": 34,
+      "isFresh": true,
+      "currentPrice": 47347.94,
+      "decimals": 2,
+      "confidenceNote": "Market conditions are ambiguous, no guarantees.",
+      "rationale": "Despite a bullish EMA crossover and positive momentum indicators, the presence of a bearish candlestick pattern and proximity to resistance creates uncertainty.",
+      "conflictingFactors": [
+        "Bearish Close candlestick pattern",
+        "Near Resistance"
+      ],
+      "checks": {
+        "marketStructure": {
+          "label": "Market Structure",
+          "status": "Bullish",
+          "detail": "Bullish structure with higher highs and higher lows.",
+          "aligned": true
+        },
+        "momentum": {
+          "label": "Momentum",
+          "status": "Bullish",
+          "detail": "Bullish momentum with positive MACD and RSI above 60.",
+          "aligned": true
+        },
+        "keyLevels": {
+          "label": "Key Levels",
+          "status": "Near Resistance",
+          "detail": "Price is currently testing resistance at 47380.",
+          "aligned": true
+        }
+      },
+      "indicators": {
+        "ema10": 47329.51680330664,
+        "ema14": 47315.88810374585,
+        "emaCrossover": "Bullish",
+        "rsi14": 64.4,
+        "macdHistogram": 2.747105138205022,
+        "supportLevel": 47162.29,
+        "resistanceLevel": 47380,
+        "volatilityState": "Low",
+        "candlePattern": "Bearish Close"
+      },
+      "outcome": "PENDING",
+      "verifiedClosePrice": null,
+      "verifiedAt": null,
+      "createdAt": "2026-12-23T07:10:33.544Z",
+      "ownerId": "guest"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_c9aa488de4",
+      "title": "NO TRADE · BTC/USDT",
+      "message": "Entry 01:32 PM (Asia/Dhaka) · 1 min · Claude",
+      "type": "warning",
+      "read": false,
+      "createdAt": "2026-12-23T07:30:45.004Z"
+    },
+    {
+      "id": "ntf_c24269c3c3",
+      "title": "NO TRADE · EUR/USD",
+      "message": "Entry 01:31 PM (Asia/Dhaka) · 1 min · Gemini",
+      "type": "warning",
+      "read": false,
+      "createdAt": "2026-12-23T07:30:40.609Z"
+    },
+    {
+      "id": "ntf_610cd3a940",
+      "title": "CALL · EUR/USD",
+      "message": "Entry 01:20 PM (Asia/Dhaka) · 5 min · ChatGPT",
+      "type": "signal",
+      "read": false,
+      "createdAt": "2026-12-23T07:17:21.699Z"
+    },
+    {
+      "id": "ntf_264caf25fb",
+      "title": "CALL · BTC/USDT",
+      "message": "Entry 01:18 PM (Asia/Dhaka) · 1 min · Gemini",
+      "type": "signal",
+      "read": false,
+      "createdAt": "2026-12-23T07:17:17.749Z"
+    },
+    {
+      "id": "ntf_a4db9c441c",
+      "title": "CALL · BTC/USDT",
+      "message": "Entry 01:13 PM (Asia/Dhaka) · 1 min · Claude",
+      "type": "signal",
+      "read": false,
+      "createdAt": "2026-12-23T07:12:17.577Z"
+    },
+    {
+      "id": "ntf_e9a8fe31e6",
+      "title": "NO TRADE · EUR/GBP",
+      "message": "Entry 01:15 PM (Asia/Dhaka) · 5 min · ChatGPT",
+      "type": "warning",
+      "read": false,
+      "createdAt": "2026-12-23T07:11:48.409Z"
+    },
+    {
+      "id": "ntf_3abd95846a",
+      "title": "NO TRADE · BTC/USDT",
+      "message": "Entry 01:12 PM (Asia/Dhaka) · 1 min · Gemini",
+      "type": "warning",
+      "read": false,
+      "createdAt": "2026-12-23T07:11:12.254Z"
+    },
+    {
+      "id": "ntf_90d425b549",
+      "title": "NO TRADE · BTC/USDT",
+      "message": "Entry 01:11 PM (Asia/Dhaka) · 1 min · ChatGPT",
+      "type": "warning",
+      "read": false,
+      "createdAt": "2026-12-23T07:10:33.545Z"
+    },
+    {
+      "id": "ntf_welcome",
+      "title": "MIR AI SIGNAL PRO Ready",
+      "message": "Select a live Forex or Crypto pair and press GET SIGNAL to analyze real market candles.",
+      "type": "system",
+      "read": false,
+      "createdAt": "2026-12-23T07:03:11.165Z"
+    }
+  ],
+  "apiErrors": [
+    {
+      "id": "err_9ba27fbf",
+      "source": "Claude",
+      "message": "OpenRouter returned an invalid JSON response from anthropic/claude-haiku-5.5.",
+      "timestamp": "2026-12-23T07:11:44.900Z"
+    },
+    {
+      "id": "err_3116c73b",
+      "source": "Claude",
+      "message": "OpenRouter returned an invalid JSON response.",
+      "timestamp": "2026-12-23T07:11:14.698Z"
+    },
+    {
+      "id": "err_accf9351",
+      "source": "Claude",
+      "message": "anthropic/claude-3.5-sonnet is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models",
+      "timestamp": "2026-12-23T07:10:33.902Z"
+    },
+    {
+      "id": "err_6a114566",
+      "source": "Gemini",
+      "message": "google/gemini-2.5-flash is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models",
+      "timestamp": "2026-12-23T07:10:33.714Z"
+    },
+    {
+      "id": "err_ea9533f0",
+      "source": "ChatGPT",
+      "message": "This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+      "timestamp": "2026-12-23T07:09:28.646Z"
+    },
+    {
+      "id": "err_fb6c6cc2",
+      "source": "ChatGPT",
+      "message": "This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+      "timestamp": "2026-12-23T07:05:43.581Z"
+    },
+    {
+      "id": "err_8fff6862",
+      "source": "Gemini",
+      "message": "google/gemini-2.5-flash is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models",
+      "timestamp": "2026-12-23T07:05:33.437Z"
+    }
+  ],
+  "enabledModels": {
+    "chatgpt": true,
+    "gemini": true,
+    "claude": true
+  }
+}
